@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 #
 # pause installer: fetches a release of pause from
-# github.com/LoremLabs/homebrew-pause, checks it against the release's
+# github.com/LoremLabs/homebrew-pausing, checks it against the release's
 # checksums.txt and puts it on your PATH.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pause/main/install.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pause/main/install.sh | sudo bash   # to /usr/local
+#   curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pausing/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pausing/main/install.sh | sudo bash   # to /usr/local
 #
 # Env:
 #   VERSION   "latest" (default), or "v0.1.0" / "0.1.0" for a given release.
@@ -21,7 +21,7 @@ set -e
 # INSTALLER_VERSION shows which one is live.
 INSTALLER_VERSION="1.0"
 
-REPO_URL="https://github.com/LoremLabs/homebrew-pause"
+REPO_URL="https://github.com/LoremLabs/homebrew-pausing"
 BIN="pause"
 
 echo "Installing $BIN (installer v${INSTALLER_VERSION})"
@@ -139,7 +139,7 @@ INSTALL_DIR="$PREFIX/bin"
 if ! mkdir -p "$INSTALL_DIR"; then
   echo "Error: could not create $INSTALL_DIR." >&2
   echo "       Use sudo, or set PREFIX to a directory you own:" >&2
-  echo "         curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pause/main/install.sh | PREFIX=\$HOME/.local bash" >&2
+  echo "         curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pausing/main/install.sh | PREFIX=\$HOME/.local bash" >&2
   exit 1
 fi
 

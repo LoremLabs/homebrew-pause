@@ -1,4 +1,4 @@
-# homebrew-pause
+# homebrew-pausing
 
 Homebrew tap and releases for `pause`, which runs your coding agent (Claude
 Code, or any command) and lets you step away to chat while it works.
@@ -6,17 +6,17 @@ Code, or any command) and lets you step away to chat while it works.
 ## Install
 
 ```sh
-brew install loremlabs/pause/pause
+brew install loremlabs/pausing/pause
 ```
 
 Use the full name. Homebrew 7 trusts a formula installed by its full name;
-after a bare `brew tap loremlabs/pause`, `brew install pause` is refused
-until you run `brew trust --formula loremlabs/pause/pause`.
+after a bare `brew tap loremlabs/pausing`, `brew install pause` is refused
+until you run `brew trust --formula loremlabs/pausing/pause`.
 
 Without Homebrew, on macOS or Linux:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pause/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/LoremLabs/homebrew-pausing/main/install.sh | bash
 ```
 
 Then:
